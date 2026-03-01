@@ -1,3 +1,6 @@
+import sys, os
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+
 from task.app.main import run
 
 # TODO:
@@ -10,9 +13,8 @@ from task.app.main import run
 
 run(
     deployment_name='gpt-4o',
-    # TODO:
-    #  1. Use `seed` parameter with value 42 (or whatever you want)
-    #  2. Use `n` parameter with value 5
+    seed=67,
+    n=5,  # Number of chat completion choices to generate
 )
 
 # Check the content in choices. The expected result is that in almost all choices the result will be the same.

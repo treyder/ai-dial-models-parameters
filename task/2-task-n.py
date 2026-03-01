@@ -1,3 +1,6 @@
+import sys, os
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+
 from task.app.main import run
 
 # TODO:
@@ -11,9 +14,8 @@ from task.app.main import run
 # - gemini-2.5-pro
 
 run(
-    # TODO:
-    #  1. Provide `deployment_name` with model from the list above👆
-    #  2. Use `n` parameter with value in range from 1 to 5!
+    deployment_name='gemini-2.5-pro',
+    n=2,  # Number of chat completion choices to generate
 )
 
 # Pay attention to the number of choices in the response!

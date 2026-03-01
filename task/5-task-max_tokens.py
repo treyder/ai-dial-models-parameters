@@ -1,3 +1,6 @@
+import sys, os
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+
 from task.app.main import run
 
 # TODO:
@@ -6,6 +9,7 @@ from task.app.main import run
 
 run(
     deployment_name='gpt-4o',
+    max_tokens=10,  # Maximum number of tokens to generate in the response
     # TODO:
     #  Use `max_tokens` parameter with value 10
 )

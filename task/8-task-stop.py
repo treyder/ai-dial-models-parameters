@@ -1,3 +1,6 @@
+import sys, os
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+
 from task.app.main import run
 
 # TODO:
@@ -9,8 +12,8 @@ from task.app.main import run
 
 run(
     deployment_name='gpt-4o',
-    print_only_content=True,
-    # TODO:
+    print_only_content=False,
+    stop=["Apple is cool", "Apple top"]
     #  1. Use `stop` parameter with value "\n\n"
     #  2. Use `stop` parameter with values ["**Embedding Layer**", "**Transformer Blocks**", "**Training**"]
     #  3. Optional: Set `print_only_content` as False to see the full JSON and what is the `finish_reason`
