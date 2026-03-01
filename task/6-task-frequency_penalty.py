@@ -1,3 +1,6 @@
+import sys, os
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+
 from task.app.main import run
 
 # TODO:
@@ -11,7 +14,7 @@ from task.app.main import run
 run(
     deployment_name='gpt-4o',
     print_only_content=True,
-    # TODO:
+    frequency_penalty=-1.0,  # Adjust the frequency penalty to see its effect
     #  Use `frequency_penalty` parameter with different range (-2.0 to 2.0).
 )
 
